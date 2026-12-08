@@ -140,11 +140,16 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="ExampleMM.cpp" />
+    <ClCompile Include="Bin.cpp" />
+    <ClCompile Include="Sequential.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="OpemMP.cpp" />
+    <ClCompile Include="Sequential_Test.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="ExampleMM.h" />
+    <ClInclude Include="Sequential.h" />
+    <ClInclude Include="OpenMP.h" />
+    <ClInclude Include="Sequential_Test.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
